@@ -57,6 +57,10 @@ jobs:
       - name: Slot corrections generator
         run: node --test ../../scripts/slot-corrections.test.mjs
 
+      # After the build: every receiver data file in lib/ is in the component (phone-links.json was not, 0.24.96–0.24.97).
+      - name: Receiver data files shipped
+        run: node --test ../../scripts/joomla-lib-data.test.mjs
+
       - name: Language check
         run: node ../../scripts/check-language.mjs com_claudecowork/administrator/lib
 

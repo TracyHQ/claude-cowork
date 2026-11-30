@@ -39,6 +39,10 @@ cp lib/hideable-slots.json com_claudecowork/administrator/lib/
 # What Tracy's kit knows better than a released contract, per contract: receiver data like the three above. Without it a
 # receiver holds every slot to its contract, again with no error.
 cp lib/slot-corrections.json com_claudecowork/administrator/lib/
+# The reviewed phone slots a contract may make callable (phone.link), per contract: receiver data like the four above.
+# Without it a receiver advertises no phone slot at all, again with no error: 0.24.96 and 0.24.97 shipped the operation
+# with no file, and no site ever linked a phone (Tracy dev, 30/11/2026: `phone_links.contracts: []` on JA Diner 1.0.8).
+cp lib/phone-links.json com_claudecowork/administrator/lib/
 
 # The release manifest: every file the package puts on a site, by its webroot path, with its sha256
 # — read off the extension manifests the installer follows, after the engine copy above and before
